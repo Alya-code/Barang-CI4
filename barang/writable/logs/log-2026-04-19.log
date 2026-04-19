@@ -1,0 +1,280 @@
+CRITICAL - 2026-04-19 01:55:02 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:55:41 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:06 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:08 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: /]
+in APPPATH\Views\Barang\index.php on line 1.
+ 1 APPPATH\Views\Barang\index.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\index.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/index', [], true)
+ 5 APPPATH\Controllers\Barang.php(19): view('barang/index', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->index()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:09 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:12 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:12 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:12 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:30 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:31 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: edit/3]
+in APPPATH\Views\Barang\edit.php on line 1.
+ 1 APPPATH\Views\Barang\edit.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\edit.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/edit', [], true)
+ 5 APPPATH\Controllers\Barang.php(42): view('barang/edit', [...])
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->edit('3')
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+CRITICAL - 2026-04-19 01:59:39 --> ErrorException: Undefined property: CodeIgniter\View\View::$load
+[Method: GET, Route: add]
+in APPPATH\Views\Barang\add.php on line 1.
+ 1 APPPATH\Views\Barang\add.php(1): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined property: CodeIgniter\\View\\View::$load', 'D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\add.php', 1)
+ 2 SYSTEMPATH\View\View.php(240): include('D:\\xampp\\htdocs\\barang\\app\\Views\\Barang\\add.php')
+ 3 SYSTEMPATH\View\View.php(243): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1250): CodeIgniter\View\View->render('barang/add', [], true)
+ 5 APPPATH\Controllers\Barang.php(25): view('barang/add')
+ 6 SYSTEMPATH\CodeIgniter.php(951): App\Controllers\Barang->add()
+ 7 SYSTEMPATH\CodeIgniter.php(497): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Barang))
+ 8 SYSTEMPATH\CodeIgniter.php(340): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
